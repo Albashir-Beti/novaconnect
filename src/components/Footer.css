@@ -1,0 +1,49 @@
+
+.footer {
+  background: #172033;
+  color: white;
+  padding: 55px 30px 25px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.footer-container > div:first-child p {
+  color: #a7b0c0;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 400px;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding-top: 22px;
+  border-top: 1px solid #303b50;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  color: #a7b0c0;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 20px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
